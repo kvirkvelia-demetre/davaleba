@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+<form method="POST">
+    {% csrf_token %}
+
+    <p>
+       <label>სახელი</label>
+        {{ form.first_name }}
+        {{ form.first_name.errors }}
+    </p>
+
+    <p>
+       <label>გვარი</label>
+        {{ form.last_name }}
+        {{ form.last_name.errors }}
+    </p>
+
+    <p>
+        <label>მეილი</label>
+        {{ form.email }}
+        {{ form.email.erros }}
+    </p>
+
+    <p>
+       <label>ასაკი</label>
+        {{ form.age }}
+        {{ form.age.errors }}
+    </p>
+
+    <p>
+       <label>კურსი</label>
+        {{ form.course }}
+        {{ form.course.errors }}
+    </p>
+    <button type="submit">დარეგისტრირება</button>
+</form>
+</body>
+</html>
